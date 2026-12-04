@@ -28,7 +28,7 @@ Built by [CloudAid Inc.](https://brainmox.com) · Toronto, Canada · Hello@brain
 ## Links
 
 - 🌐 **Website:** [brainmox.com](https://brainmox.com/)
-- ✉️ **Contact:** hello@brainmox.com · +1-647-578-8440 (CA) / +1-800-406-7400 (US)
+- ✉️ **Contact:** hello@brainmox.com · +1-647-329-1859 (CA) / +1-800-337-7699 (US)
 - 📝 **Blog:** [brainmox.com/blog](https://brainmox.com/blog/)
 - 🔄 **Changelog:** [brainmox.com/changelog](https://brainmox.com/changelog/)
 - 🎨 **Brand:** [brainmox.com/brand](https://brainmox.com/brand/)
